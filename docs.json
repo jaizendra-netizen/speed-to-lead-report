@@ -1,0 +1,10 @@
+{
+  "name": "speed-to-lead-report",
+  "description": "Go library, CLI and container image: median and p90 minutes to first touch and the share of leads answered inside your target, MIT",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
